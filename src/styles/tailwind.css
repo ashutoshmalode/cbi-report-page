@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Global Colors */
+    --global-bg-1: #003366;
+    --global-bg-2: #02629d;
+    --global-bg-3: #4d0246;
+    --global-bg-4: #e3e0e0;
+    --global-bg-5: #eaeaea;
+    --global-bg-6: #ffffff;
+    --global-bg-7: #1b3965;
+    --global-bg-8: #000000;
+    --global-bg-9: #7b7474;
+    --global-bg-10: #9c9c9c;
+    --global-bg-11: #b1b5bb;
+    --global-bg-12: #c4c4c4;
+    --global-bg-13: #d9d9d9;
+    --global-bg-14: #5b5b5b;
+    
+    --global-text-1: #000000;
+    --global-text-2: #003366;
+    --global-text-3: #16639e;
+    --global-text-4: #1e1e1e;
+    --global-text-5: #5b5b5b;
+    --global-text-6: #e16826;
+    --global-text-7: #ffffff;
+
+    /* Button Colors */
+    --button-bg-1: #1b3965;
+    --button-bg-2: #4e0346;
+    --button-bg-3: #5b5b5b;
+    --button-bg-4: #9b9b9b;
+    --button-text-1: #4d0246;
+
+    /* Footer Colors */
+    --footer-bg-1: #1b3965;
+    --footer-text-1: #ffffff;
+  }
+}
+
+@layer utilities {
+  /* Global */
+  .bg-global-1 {
+    background-color: var(--global-bg-1);
+  }
+  .bg-global-2 {
+    background-color: var(--global-bg-2);
+  }
+  .bg-global-3 {
+    background-color: var(--global-bg-3);
+  }
+  .bg-global-4 {
+    background-color: var(--global-bg-4);
+  }
+  .bg-global-5 {
+    background-color: var(--global-bg-5);
+  }
+  .bg-global-6 {
+    background-color: var(--global-bg-6);
+  }
+  .bg-global-7 {
+    background-color: var(--global-bg-7);
+  }
+  .bg-global-8 {
+    background-color: var(--global-bg-8);
+  }
+  .bg-global-9 {
+    background-color: var(--global-bg-9);
+  }
+  .bg-global-10 {
+    background-color: var(--global-bg-10);
+  }
+  .bg-global-11 {
+    background-color: var(--global-bg-11);
+  }
+  .bg-global-12 {
+    background-color: var(--global-bg-12);
+  }
+  .bg-global-13 {
+    background-color: var(--global-bg-13);
+  }
+  .bg-global-14 {
+    background-color: var(--global-bg-14);
+  }
+
+  .text-global-1 {
+    color: var(--global-text-1);
+  }
+  .text-global-2 {
+    color: var(--global-text-2);
+  }
+  .text-global-3 {
+    color: var(--global-text-3);
+  }
+  .text-global-4 {
+    color: var(--global-text-4);
+  }
+  .text-global-5 {
+    color: var(--global-text-5);
+  }
+  .text-global-6 {
+    color: var(--global-text-6);
+  }
+  .text-global-7 {
+    color: var(--global-text-7);
+  }
+
+  /* Button */
+  .bg-button-1 {
+    background-color: var(--button-bg-1);
+  }
+  .bg-button-2 {
+    background-color: var(--button-bg-2);
+  }
+  .bg-button-3 {
+    background-color: var(--button-bg-3);
+  }
+  .bg-button-4 {
+    background-color: var(--button-bg-4);
+  }
+  .text-button-1 {
+    color: var(--button-text-1);
+  }
+
+  /* Footer */
+  .bg-footer-1 {
+    background-color: var(--footer-bg-1);
+  }
+  .text-footer-1 {
+    color: var(--footer-text-1);
+  }
+}
